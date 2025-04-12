@@ -4,7 +4,7 @@ This project works on the basis of simulating a pseudorandomly generated world, 
 
 For any bugs, such as a flat world or simply no world, I recommend simply reruning the code. In the case of major holes in the world, it is because the lake map has too much influence (seen as a multiplication of a float between 0 and 1). Parameters that can be changed are the octaves, even though I personally recommend to have at least 10 for a decent result, as well as the sediment deposition (also a float value between 0 and 1) to have more or less valleys.
 
-I am working on a librairy for this code at the momment.
+I am working on a library for this code at the momment.
 
 What you need to run this code:
 * Having python 3.6 or higher (3.8 or higher is recommended)
