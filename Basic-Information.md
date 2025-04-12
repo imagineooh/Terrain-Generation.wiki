@@ -7,6 +7,6 @@ For any bugs, such as a flat world or simply no world, I recommend simply reruni
 I am working on a librairy for this code at the momment.
 
 What you need to run this code:
-* Having python 3.6 or higher (3.8 is recommended)
+* Having python 3.6 or higher (3.8 or higher is recommended)
 * Numpy, Matplotlob, Scipy Image and Random installed
 
