@@ -7,6 +7,8 @@ For any bugs, such as a flat world or simply no world, I recommend simply reruni
 The library does not upadate how the code functions, but I did clean it up so that it is clearly visible. Comments have as well been simplified. 
 Library Implementations shows how to make the code function properly.
 
+Even though the library is practical, I still recommend to check out the original code as, personally, I prefer it and is the basis for all the other codes in the project. You also have possibilities to mess around with data structures and implement lines of code that are commented with """""".
+
 What you need to run this code:
 * Having python 3.6 or higher (3.8 or higher is recommended)
 * Numpy, Matplotlob, Scipy Image and Random installed
