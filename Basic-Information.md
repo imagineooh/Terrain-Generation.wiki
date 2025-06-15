@@ -13,6 +13,8 @@ I am working on a library for the code. Just as a disclaimer:
 
 * The planned library is to be out by June 2025
 
+* A fully downloadable (not only sources root type) library is in the making, estimated by august 2025
+
 What you need to run this code:
 * Having python 3.6 or higher (3.8 or higher is recommended)
 * Numpy, Matplotlob, Scipy Image and Random installed
