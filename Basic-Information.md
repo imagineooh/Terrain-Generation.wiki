@@ -28,6 +28,7 @@ A newly revised version is set for Late-August 2026, the new version implementin
 * More precise water erosion that is more physically realistic
 * Sediment bug fixes
 * Performance increase
+
 A later version, possibly set for mid 2027 will focus on:
 * Ecosystems
 * Better 3D rendering
