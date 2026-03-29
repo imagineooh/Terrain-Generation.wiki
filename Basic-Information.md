@@ -20,3 +20,14 @@ What you need to run this code:
 * Numpy, Matplotlob, Scipy Image and Random installed
 * When the librairy will be out, Libary and the wished implementations file are to be placed in the same folder (or project)!
 
+
+## AS OF MARCH 2026
+
+The project is once again ongoing, this time exploring the possibilities of memory allocation in large arrays that are simulated real time.
+A newly revised version is set for Late-August 2026, the new version implementing:
+* More precise water erosion that is more physically realistic
+* Sediment bug fixes
+* Performance increase
+A later version, possibly set for mid 2027 will focus on:
+* Ecosystems
+* Better 3D rendering
